@@ -65,7 +65,7 @@ position = "bottom-right"
 
 [ui.sound]
 # Set false if agent state sounds become distracting.
-enabled = true
+enabled = false
 
 [session]
 # Resume supported agents into their native sessions after Herdr restores a session.
